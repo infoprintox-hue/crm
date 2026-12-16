@@ -1,0 +1,157 @@
+@media screen {
+@layer crmFinish {
+body.v68-ui{--vlui-paper:#fff;--vlui-page:#f8f8fb;--vlui-field:#fafafd;--vlui-ink:#22212c;--vlui-quiet:#676478;--vlui-line:#e5e4ec;--vlui-accent:#5435a5;--vlui-selection:#efebff;--vlui-action:#5636a7;--vlui-space:20px;accent-color:var(--vlui-accent)}
+body.v68-ui[data-theme=dark]{color-scheme:dark;--vlui-paper:#202128;--vlui-page:#14151a;--vlui-field:#2a2b35;--vlui-ink:#f4f3fa;--vlui-quiet:#c0bece;--vlui-line:#3c3d49;--vlui-accent:#cec0ff;--vlui-selection:#393154;--vlui-action:#684bb8}
+.appearance{display:grid!important;gap:6px;padding:10px;font-size:12px;font-weight:600}
+.appearance select{width:100%!important;min-height:38px!important}
+:is(.modal,dialog,.bill-studio-page,.vl-catalog,.crm-profile-options,.desk-toolbar,.vlReview,.vlInbox,.sales-head,.boardtop) :is(input:not([type=checkbox],[type=radio],[type=file],[type=color],[type=range]),textarea,select){box-sizing:border-box!important;min-width:0!important;max-width:100%!important;min-height:40px!important;padding:9px 11px!important;border:1px solid var(--vlui-line)!important;border-radius:10px!important;background:var(--vlui-field)!important;color:var(--vlui-ink)!important;line-height:1.35!important}
+body.v68-ui :focus-visible{outline:2px solid var(--vlui-accent)!important;outline-offset:2px!important}
+.modal-backdrop{padding:var(--vlui-space)!important;box-sizing:border-box!important}
+.modal-backdrop .modal{border-radius:20px!important;max-height:calc(100dvh - 2 * var(--vlui-space))!important;display:flex!important;flex-direction:column!important;padding:0!important;overflow:hidden!important;min-height:0!important;height:auto!important}
+.modal :is(.modal-header,.modal-footer){padding:14px var(--vlui-space)!important;flex:none!important;gap:10px!important;align-items:center!important;border-color:var(--vlui-line)!important}
+.modal .modal-body{padding:var(--vlui-space)!important;min-height:0!important;overflow:auto!important;overscroll-behavior:contain}
+.modal :is(.modal-body,.modal-header,.modal-footer,.form-grid,.leadToolbar,.call-result)>*{min-width:0!important}
+.modal .form-grid,.modal .call-result{gap:12px!important}
+.modal :is(.field-wide,.vl-fold){grid-column:1/-1!important}
+.modal :is(.lead-requirements,.service-picker,.vl-fold,.vlReview){border-radius:12px!important;border:1px solid var(--vlui-line)!important;overflow-wrap:anywhere}
+.modal :is(.vl-fold>summary,.lead-requirements){padding:12px 14px!important}
+.modal .call-options{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+.modal .call-options button{width:100%!important;white-space:normal!important;padding:6px!important}
+:is(.modal-footer,.decision,.bill-studio-actions,.vlReview,.desk-toolbar,.softwarebar,.appointmentHead) button:not(.vlPick,.vl-arrow){min-height:38px!important;border-radius:10px!important}
+.modal .service-row{display:grid!important;grid-template-columns:1.45fr 1fr 1fr 1.1fr!important;align-items:center!important;padding:9px 12px!important;gap:4px!important}
+.modal .service-row>*{min-width:0!important;text-wrap:balance;white-space:normal!important}
+.modal .service-row>*:not(:first-child){text-align:center!important;justify-content:center!important}
+.modal .service-row input{width:17px!important;height:17px!important}
+:is(.sales-grid,.task-tiles,.web-panels,.web-charts,.bill-summary-grid,.vl-collection-kpis){gap:14px!important}
+:is(.desk-card,.web-panels>article,.web-charts>article,.task-tiles>article,.bill-option-card,.bill-total-card){border-radius:15px!important;border:1px solid var(--vlui-line)!important;box-shadow:none!important}
+:is(.desk-toolbar,.softwarebar,.sales-head,.appointmentHead,.bill-filter-line){align-items:center!important;gap:8px!important}
+:is(.desk-card,.modal,.bill-studio-page,.vlReview) button{box-sizing:border-box!important}
+body.v68-ui :is(.desk-actions button.call-cta,.decision button[aria-pressed=true],.day-switch button[aria-pressed=true],.sales-utils button[aria-pressed=true]){background:var(--vlui-selection)!important;color:var(--vlui-accent)!important;border-color:var(--vlui-line)!important}
+@media(max-width:760px){
+body.v68-ui{--vlui-space:14px}
+.modal-backdrop{padding:0!important;align-items:end!important}
+.modal-backdrop .modal{width:100%!important;max-width:100vw!important;max-height:96dvh!important;border-radius:20px 20px 0 0!important;margin:0!important}
+.modal .modal-footer{padding-bottom:calc(12px + env(safe-area-inset-bottom))!important;flex-wrap:wrap!important}
+.modal .modal-header{max-height:35dvh!important;overflow:auto!important;align-items:flex-start!important}
+.modal .modal-header>div{flex:1!important}
+.modal .modal-body:has(.call-result){display:flex!important;flex-direction:column!important;gap:12px!important}
+.modal .modal-body:has(.call-result)>*{flex:none!important;width:100%!important;box-sizing:border-box!important}
+.modal .service-row{font-size:11px!important;padding:9px 6px!important;grid-template-columns:1.25fr 1fr 1fr 1fr!important}
+.modal .service-row>*{font-size:clamp(10px,2.8vw,12px)!important;overflow-wrap:anywhere!important}
+.modal .call-options,.modal .leadToolbar{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+.modal .leadToolbar :is(.projectShortcuts,.vl-work-actions){grid-column:1/-1!important;display:flex!important;gap:7px!important;margin:0!important}
+.modal .leadToolbar button:not(.wk-start,.vlPick){flex:1!important;min-height:36px!important;width:100%!important}
+.modal .leadToolbar button.wk-start{display:none!important}
+.modal .form-grid:not(.decision),.bill-studio-page :is(.bill-parties,.bill-upper-grid,.bill-payment-layout,.bill-bank-grid,.bill-meta-grid),.vl-catalog .catalogPair{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+.modal .form-grid>*{grid-column:1!important}
+.modal :is(input:not([type=checkbox],[type=radio]),textarea,select){font-size:16px!important}
+body.v68-ui #sales .sales-calendar .sales-utils{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px!important}
+body.v68-ui #sales .sales-calendar .sales-utils>*{grid-column:span 2!important;font-size:12px!important}
+body.v68-ui #sales .sales-calendar .sales-utils>:nth-child(n+4){grid-column:span 3!important}
+}
+}
+}
+@media screen {
+@layer crmFinish {
+body.v68-ui[data-theme=dark]{background:var(--vlui-page)!important;color:var(--vlui-ink)!important}
+body[data-theme=dark] :is(#vl-workspace,.wrap,.page,.desk-toolbar,.sales-head,.softwarebar,.appointmentHead,.bill-studio-page){background:var(--vlui-page)!important}
+body[data-theme=dark] :where(#vl-workspace,.modal,.vlInbox,.vlChoose,.vlReview,.vlInvite,.vl-catalog,.crm-profile-options,dialog) :where(div,span,p,small,b,strong,h1,h2,h3,h4,h5,label,summary,section,article,form,fieldset,legend,li,table,th,td,header,footer,details,aside,a,button,time,em,dl,dt,dd){color:var(--vlui-ink)!important;border-color:var(--vlui-line)!important;box-shadow:none!important}
+body[data-theme=dark] :where(#vl-workspace,.modal,.vlInbox,.vlChoose,.vlReview,.vlInvite,.vl-catalog,dialog) :where(div,section,article,form,fieldset,details,summary,table,thead,tbody,tr,th,td,header,footer,aside,dl,li,span:not(.vlFace)):where(:not(.modal-backdrop,.phoneVeil,.page,.wrap,.vl-rail,.vl-sections,.bill-studio-page,.modal,.crm-profile-options)){background-color:transparent!important}
+body[data-theme=dark] :is(#crm-header,.vl-rail-inner,.vl-sections,.crm-profile-options,.modal,dialog,.card,.desk-card,.desk-lead,.desk-empty,.modal-header,.modal-footer,.vlReview,.vl-catalog article,.web-panels>article,.web-charts>article,.task-tiles>article,.bill-table-wrap,.bill-party,.bill-total-card,.bill-option-card,.bill-items-section,.job,.panel,.vlChoose,.sales-more[open]>div,.vlInbox,.vlInvite,.popover,.menu,.dropdown,.sheet,#demo-notice){background:var(--vlui-paper)!important;color:var(--vlui-ink)!important;border-color:var(--vlui-line)!important}
+body[data-theme=dark] :is(#vl-workspace,.modal,dialog,.vlInbox,.vlInvite,.vlReview,.crm-profile-options) :is(button,select,input,textarea,option,.vl-fold>summary,.service-labels,.lead-requirements,.day-strip,.day-switch,.desk-tabs,th,.vlFace,.bill-rte,.desk-tag){background:var(--vlui-field)!important;color:var(--vlui-ink)!important;border-color:var(--vlui-line)!important}
+body[data-theme=dark] :is(#vl-workspace,.modal,dialog,.vlInbox,.vlInvite,.vlReview) :is(button.active,button[aria-current=page],button[aria-pressed=true],button.call-cta,.btn.dark,.button-primary,button[type=submit],button:hover,a:hover,.vlPrimary,.vlFace,.sales-more[open]>summary){background:var(--vlui-selection)!important;color:var(--vlui-accent)!important}
+body[data-theme=dark] :is(#vl-workspace,.modal,dialog) :is(small,time,.cardsub,.desk-note,.field-label,.muted){color:var(--vlui-quiet)!important}
+body[data-theme=dark] :is(#vl-workspace,.modal,dialog) :is(a,button span,button b){color:inherit!important}
+body[data-theme=dark] :is(#vl-workspace,.modal,dialog) :is(button.danger,.button-danger,.error){color:#ffabae!important}
+body[data-theme=dark] :is(input,textarea)::placeholder{color:#aaa9bd!important}
+body[data-theme=dark] #vl-workspace #sales .desk-lead[data-copied-once=yes]{background:#403624!important}
+body[data-theme=dark] #vl-workspace #sales .desk-lead[data-copied-once=yes][data-dial=called]{background:#1b3937!important}
+body[data-theme=dark] #vl-workspace #sales .desk-lead[data-copied-once=yes][data-follow=yes]{background:#342d49!important}
+body[data-theme=dark] .vl-home img{filter:brightness(0) invert(1)!important}
+body[data-theme=dark] :is(.modal-backdrop,.phoneVeil){background:rgba(4,5,10,.64)!important}
+body[data-theme=dark] :is(.crm-profile-options,.modal,dialog,.sales-more[open]>div){box-shadow:0 18px 64px #0006!important;border:1px solid var(--vlui-line)!important}
+}
+}
+@media screen {
+@layer crmFinish {
+body[data-theme=dark] #vl-workspace :is(.vl-home,.vl-home *,.desk-lead h3 button,.desk-lead button:not(.call-cta):not([aria-pressed=true]),.vl-sections button:not(.active):not(:hover),.day-strip button:not([aria-pressed=true]),.desk-tabs button:not([aria-pressed=true])){background:transparent!important}
+body[data-theme=dark] .vl-home .vl-wordmark-image img{filter:invert(1) hue-rotate(180deg)!important}
+body[data-theme=dark] #vl-workspace .desk-lead :is(.desk-name,.desk-call-state,.desk-phone,.desk-bottom,.desk-meta){background:transparent!important}
+body[data-theme=dark] #vl-workspace :is(.vl-greeter,.vl-greeter *){border-color:var(--vlui-ink)!important;filter:none!important}
+body[data-theme=dark] #vl-workspace :is(.service-picker,.service-row,.lead-requirements,.vl-fold,.vl-lead-tags,.call-result) {border-color:var(--vlui-line)!important}
+body[data-theme=dark] #vl-workspace .service-row label{background:none!important}
+body[data-theme=dark] #vl-workspace .service-row input{accent-color:#9569de!important}
+body[data-theme=dark] #vl-workspace .desk-lead .desk-actions button:not(.call-cta){background:var(--vlui-field)!important}
+body.v68-ui:has(.modal-backdrop) #demo-notice{display:none!important}
+@media(max-width:760px){
+.modal .modal-header{min-height:0!important;margin:0!important}
+.modal .modal-body:has(.call-result){justify-content:flex-start!important}
+.modal .modal-body:has(.call-result)>*{margin:0!important;min-height:0!important}
+.modal .service-row>*{padding:4px 0!important}
+.modal .lead-requirements{grid-template-columns:90px minmax(0,1fr)!important;font-size:13px!important}
+}
+}
+}
+@media screen {
+@layer crmFinish {
+body[data-theme=dark] #vl-workspace .vl-home .vl-wordmark-image img{filter:brightness(0) invert(1)!important}
+body[data-theme=dark] #vl-workspace .vl-sections button.active svg{color:var(--vlui-accent)!important}
+body[data-theme=dark] #vl-workspace :is(.v22-whatsapp,.pkgSections li b,.bill-status,.desk-heading b){background:#203f38!important;color:#9de8cf!important}
+body[data-theme=dark] #vl-workspace :is(.pkgSections li b.except,.bill-status.unpaid){background:#482e37!important;color:#ffbecb!important}
+body[data-theme=dark] #vl-workspace .balance-ring>div{background:var(--vlui-paper)!important}
+body.v68-ui .call-result>button{background:var(--vlui-selection)!important;color:var(--vlui-accent)!important;border:1px solid var(--vlui-line)!important;border-radius:10px!important;min-height:40px!important}
+body.v68-ui .call-result .decision:not(.call-options){display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
+body.v68-ui .call-result .decision button{width:100%!important}
+body.v68-ui .modal .lead-requirements{margin-block:8px!important}
+@media(max-width:760px){
+body.v68-ui .modal .leadToolbar .vl-work-actions{grid-column:2!important;justify-content:flex-end!important}
+body.v68-ui .modal .leadToolbar .v22-whatsapp{height:32px!important;width:32px!important}
+body.v68-ui .modal .leadToolbar :is(.vlAssignment,button.vlPick,select){width:100%!important;min-height:36px!important}
+body.v68-ui .modal .leadToolbar .vlAssignment button.vlPick{border:1px solid var(--vlui-line)!important;border-radius:10px!important}
+body.v68-ui .modal .modal-body .lead-requirements dl{grid-template-columns:max-content minmax(0,1fr)!important}.modal .modal-body .lead-requirements dl div{grid-column:1/-1!important;display:grid!important;grid-template-columns:subgrid!important}
+body.v68-ui .modal .lead-requirements>*{grid-column:auto!important}
+body.v68-ui .modal .service-row{min-height:38px!important;padding:6px!important}
+body.v68-ui .modal .modal-body .vl-lead-tags{display:flex!important;flex-wrap:wrap!important;gap:6px!important}
+body.v68-ui .modal .modal-body .vl-lead-tags button{font-size:12px!important;padding:7px!important}
+}
+}
+}
+@media screen{
+@layer crmFinish{
+body.v68-ui dialog.vlChoose[open]{display:flex!important;flex-direction:column!important;gap:12px!important;width:min(456px,calc(100vw - 24px))!important;max-height:min(710px,92dvh)!important;padding:clamp(14px,4vw,22px)!important;border-radius:20px!important;overflow:hidden!important;text-align:left!important;white-space:normal!important;background:var(--vlui-paper)!important;color:var(--vlui-ink)!important;box-shadow:0 24px 80px #14132633!important}
+dialog.vlChoose>*{margin:0!important;flex:none!important;box-sizing:border-box!important}
+dialog.vlChoose :is(header,footer){gap:8px!important;display:flex!important;justify-content:space-between!important;align-items:center!important}
+dialog.vlChoose header button{border-radius:50%!important;min-width:32px!important;height:32px!important;font-size:18px!important;padding:0!important}
+dialog.vlChoose>input[type=search]{width:100%!important;margin:0!important;font-size:16px!important;height:44px!important}
+dialog.vlChoose .vlOptions{flex:0 1 auto!important;overflow-y:auto!important;min-height:0!important;max-height:48dvh!important;overscroll-behavior:contain;display:flex!important;flex-direction:column!important;gap:6px!important;padding:2px!important;margin:0 -2px!important}
+body.v68-ui dialog.vlChoose label:is(.teamOption,.allMembers){box-sizing:border-box!important;cursor:pointer;display:flex!important;gap:12px!important;align-items:center!important;width:100%!important;height:auto!important;min-height:64px!important;flex:none!important;border:1px solid var(--vlui-line)!important;background:var(--vlui-paper)!important;border-radius:12px!important;padding:10px 12px!important;margin:0!important;white-space:normal!important;line-height:1.4!important;font:500 14px/1.4 system-ui!important;text-align:left!important}
+body.v68-ui dialog.vlChoose label.allMembers{min-height:36px!important;padding:0 4px!important;border:none!important}
+dialog.vlChoose .allMembers small{margin-left:auto!important}
+body.v68-ui dialog.vlChoose label.teamOption:has(:checked){background:var(--vlui-selection)!important;border-color:#a68ae7!important}
+dialog.vlChoose .teamOption>span:nth-child(2){flex:1!important;min-width:0;overflow-wrap:anywhere}
+dialog.vlChoose .teamOption strong{display:block!important;font:600 14px/1.4 system-ui!important}
+dialog.vlChoose input[type=checkbox]{appearance:auto!important;flex:0 0 19px!important;display:block!important;width:19px!important;height:19px!important;min-height:19px!important;margin:0!important;padding:0!important;accent-color:#6741bc!important;cursor:pointer}
+dialog.vlChoose footer button{width:auto!important;height:auto!important;min-height:42px!important;padding:8px 12px!important;border-radius:10px!important;font-size:13px!important}
+body.v68-ui dialog.vlChoose footer button:last-child{background:#5837ab!important;color:white!important}
+dialog.vlChoose label:focus-within{outline:2px solid #967ce5;outline-offset:-2px}
+}}
+
+@layer picker {
+.teamSearch{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important;grid-column:1/-1!important;min-width:0!important}
+.teamSearch .teamList{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:6px;overflow:auto;max-height:min(320px,45dvh);overscroll-behavior:contain}
+.teamSearch label{display:flex!important;align-items:center!important;gap:10px!important;cursor:pointer;min-height:40px!important;margin:0!important;padding:6px!important;font-size:14px!important}
+.teamSearch .teamList label{min-height:58px!important;padding:10px!important;border-radius:12px;border:1px solid #9387bc55!important;box-sizing:border-box}
+.teamSearch .teamList label:has(:checked){background:#9570ff22!important;border-color:#a382fa!important}
+.teamSearch .teamList label>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.teamSearch .teamList small{display:block;line-height:1.4!important}
+.teamSearch input[type=checkbox]{appearance:auto!important;accent-color:#633dbc;width:19px!important;height:19px!important;min-height:0!important;flex:none!important;padding:0!important;margin:0!important}
+.teamSearch input[type=search]{width:100%!important;min-height:42px!important;font-size:16px!important}
+}
+@media screen {
+@layer crmFinish {
+body.v68-ui #vl-workspace dialog.vlChoose header button{width:32px!important;max-width:32px!important;flex:0 0 32px!important;border-radius:50%!important;padding:0!important}
+body.v68-ui #vl-workspace dialog.vlChoose footer button{width:auto!important;flex:none!important}
+body.v68-ui #vl-workspace dialog.vlChoose footer button:last-child{background:#5837ab!important;color:#fff!important}
+body.v68-ui #vl-workspace dialog.vlChoose header strong{font-size:18px!important;line-height:1.25!important}
+}
+}
